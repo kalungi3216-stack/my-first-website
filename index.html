@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Sports News & Updates</title>
+    <style>
+        :root {
+            --primary: #0a3d91;
+            --secondary: #f2f6ff;
+            --dark: #0c0c0c;
+            --text: #222;
+            --radius: 14px;
+        }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--secondary);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 22px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 26px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.7;
+        }
+        .hero {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.7)), url('back.jpg') center/cover no-repeat;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 10px;
+        }
+        .hero h2 {
+            font-size: 48px;
+            margin: 0;
+            font-weight: 800;
+            text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+        }
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+            max-width: 600px;
+        }
+        .section {
+            padding: 60px 6%;
+        }
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: var(--primary);
+            font-weight: 700;
+            text-align: center;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card .content {
+            padding: 18px;
+        }
+        .card h3 {
+            margin-top: 0;
+            font-size: 22px;
+            color: var(--primary);
+        }
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+        footer p {
+            margin: 5px 0;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>James Sports News</h1>
+        <nav>
+            <a href="#news">News</a>
+            <a href="#scores">Scores</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h2>Top Sports Updates, Anytime</h2>
+        <p>Breaking news, match analysis, live scores, and sports stories from Uganda, Africa, and worldwide.</p>
+    </div>
+
+    <section id="news" class="section">
+        <h2>Latest Sports News</h2>
+        <div class="news-grid">
+            <div class="card">
+                <img src="uganda.jpg" alt="Football">
+                <div class="content">
+                    <h3>Uganda Premier League Highlights</h3>
+                    <p>Daily match results, player insights, and exclusive interviews from top clubs.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="lakers.jpg" alt="Basketball">
+                <div class="content">
+                    <h3>Basketball Super Headlines</h3>
+                    <p>Coverage of NBA, local leagues, team transfers, and expert opinions.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="athletics.jpg" alt="Athletics">
+                <div class="content">
+                    <h3>athletics & Global Events</h3>
+                    <p>Updates from marathons, world championships, and top athlete performances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="videos" class="section">
+        <h2>Premier league best strikers</h2>
+        <div class="news-grid">
+            <div class="card">
+                <img src="madueke.jpg" alt="Video 1">
+                <div class="content">
+                    <h3>NONI MADUEKE</h3>
+                    <p>Top action moments from the latest football matches.</p>
+                    <a href="https://www.youtube.com/watch?v=LTaax_CEWAs&pp=ygUacGwgaGlnaCBsaWdodHMgbWF0Y2ggZGF5IDY%3D" target="_blank" style="color: var(--primary); font-weight: bold;">Watch Video</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="haaland.jpg" alt="Video 2">
+                <div class="content">
+                    <h3> ERLING HAALAND</h3>
+                    <p>Latest NBA highlights, scores, and game breakdowns.</p>
+                    <a href="" target="_blank" style="color: var(--primary); font-weight: bold;">Watch Video</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="saleh.jpg" alt="Video 3">
+                <div class="content">
+                    <h3>MUHAMMED SALAH</h3>
+                    <p>Interviews, sprints, and marathon highlights.</p>
+                    <a href="https://www.youtube.com/watch?v=D5m0UWZWMTc&pp=ygULc2FsYWggZ29hbHM%3D">Watch Video</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    $1
